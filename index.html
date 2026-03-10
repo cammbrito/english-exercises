@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Exercise</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>English Practice</h1>
+<p class="instruction">Complete and choose the correct answers.</p>
+
+<!-- Fill in the blank -->
+
+<div class="question">
+<p>1. She ____ to school every day.</p>
+<input type="text" id="q1">
+<p class="feedback" id="f1"></p>
+</div>
+
+<div class="question">
+<p>2. They ____ playing football right now.</p>
+<input type="text" id="q2">
+<p class="feedback" id="f2"></p>
+</div>
+
+<div class="question">
+<p>3. We ____ dinner when the phone rang.</p>
+<input type="text" id="q3">
+<p class="feedback" id="f3"></p>
+</div>
+
+<!-- Multiple choice -->
+
+<div class="question">
+
+<p>4. Choose the correct sentence:</p>
+
+<label><input type="radio" name="q4" value="a"> She don't like coffee</label><br>
+<label><input type="radio" name="q4" value="b"> She doesn't like coffee</label><br>
+<label><input type="radio" name="q4" value="c"> She not like coffee</label>
+
+<p class="feedback" id="f4"></p>
+
+</div>
+
+
+<div class="question">
+
+<p>5. Which word completes the sentence?</p>
+
+<p>I have lived here ____ 2015.</p>
+
+<label><input type="radio" name="q5" value="for"> for</label><br>
+<label><input type="radio" name="q5" value="since"> since</label><br>
+<label><input type="radio" name="q5" value="from"> from</label>
+
+<p class="feedback" id="f5"></p>
+
+</div>
+
+
+<div class="question">
+
+<p>6. Choose the correct verb tense:</p>
+
+<p>By the time we arrived, the movie ____.</p>
+
+<label><input type="radio" name="q6" value="started"> started</label><br>
+<label><input type="radio" name="q6" value="had started"> had started</label><br>
+<label><input type="radio" name="q6" value="has started"> has started</label>
+
+<p class="feedback" id="f6"></p>
+
+</div>
+
+<button onclick="checkAnswers()">Finish</button>
+
+<h2 id="result"></h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
